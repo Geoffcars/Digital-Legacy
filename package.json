@@ -1,0 +1,12 @@
+{
+  "name": "legacylock-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7",
+    "nodemailer": "^6.9.4"
+  }
+}
